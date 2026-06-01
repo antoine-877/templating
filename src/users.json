@@ -1,0 +1,27 @@
+[
+{
+  "image": "/images/krak.png",
+  "name": "Thorgar",
+  "info": "Classe : Guerrier | Niveau : 25 | PV : 320 | Or : 1500"
+},
+  {
+    "image": "/images/luna.png",
+    "name": "Eldria",
+    "info": "Classe : Mage | Niveau : 23 | PV : 180 | Mana : 400"
+  },
+  {
+    "image": "/images/pixel.png",
+    "name": "Kael",
+    "info": "Classe : Archer | Niveau : 21 | PV : 220 | Critique : 35%"
+  },
+  {
+    "image": "/images/griff.png",
+    "name": "Nyx",
+    "info": "Classe : Assassin | Niveau : 24 | PV : 200 | Agilité : 95"
+  },
+  {
+    "image": "/images/ryu.png",
+    "name": "Valen",
+    "info": "Classe : Paladin | Niveau : 26 | PV : 350 | Défense : 120"
+  }
+]
